@@ -1,0 +1,12 @@
+{
+  "name": "Guardianes_del_Aprendizaje - Copy",
+  "short_name": "Guardianes_del_Aprendizaje - Copy",
+  "id": "com.example.gamename",
+  "description": "",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
